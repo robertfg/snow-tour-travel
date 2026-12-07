@@ -28,7 +28,6 @@
         <rest_variables/>
         <role_conditions/>
         <script><![CDATA[
-        if (gs.hasRole('admin')) return;
         if (current.travel_request.nil()) {
             gs.addErrorMessage('A travel request is required.');
             current.setAbortAction(true);
