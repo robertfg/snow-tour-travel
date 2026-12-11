@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description>Tour travel management for Glide Records Music</description>
+        <device_type>browser</device_type>
+        <hint/>
+        <name/>
+        <order>100</order>
+        <roles/>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-12 21:46:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f1c7cb51e95342ed8c464272d95f9449</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Tour Travel</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Tour Travel Request" source="x_1564603_tour_t_0">6011ea0d47e01310c50b1a2f316d43e8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Tour Travel Request">6011ea0d47e01310c50b1a2f316d43e8</sys_scope>
+        <sys_update_name>sys_app_application_f1c7cb51e95342ed8c464272d95f9449</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-12 21:46:09</sys_updated_on>
+        <title>Tour Travel</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>

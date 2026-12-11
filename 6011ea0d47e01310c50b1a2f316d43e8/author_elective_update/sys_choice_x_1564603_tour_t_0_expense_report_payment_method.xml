@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 23:50:39</sys_created_on>
-            <sys_id>120260bd22d24f3c80563ab19bbd2a2e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>payment_method</sys_name>
             <sys_package display_value="Tour Travel Request" source="x_1564603_tour_t_0">6011ea0d47e01310c50b1a2f316d43e8</sys_package>
@@ -27,13 +26,12 @@
             <sequence>1</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 23:50:40</sys_created_on>
+            <sys_created_on>2026-12-11 21:49:43</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>7b45ac8bd1994f3895f8a6dd216a02af</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 23:50:40</sys_updated_on>
+            <sys_updated_on>2026-12-11 21:49:43</sys_updated_on>
             <value>corporate_card</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -47,13 +45,12 @@
             <sequence>2</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 23:50:40</sys_created_on>
+            <sys_created_on>2026-12-11 21:49:43</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>8daa12ce4e0544eba89bb9ba660257ea</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 23:50:40</sys_updated_on>
+            <sys_updated_on>2026-12-11 21:49:43</sys_updated_on>
             <value>personal_card</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -67,13 +64,12 @@
             <sequence>3</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 23:50:40</sys_created_on>
+            <sys_created_on>2026-12-11 21:49:43</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c2b5f4c215c04261956ea91a2d36a994</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 23:50:40</sys_updated_on>
+            <sys_updated_on>2026-12-11 21:49:43</sys_updated_on>
             <value>cash</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -87,13 +83,12 @@
             <sequence>4</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 23:50:40</sys_created_on>
+            <sys_created_on>2026-12-11 21:49:43</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>18432c10416f44feabe6d94c06ae2bc6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 23:50:40</sys_updated_on>
+            <sys_updated_on>2026-12-11 21:49:43</sys_updated_on>
             <value>invoice</value>
         </sys_choice>
     </sys_choice>

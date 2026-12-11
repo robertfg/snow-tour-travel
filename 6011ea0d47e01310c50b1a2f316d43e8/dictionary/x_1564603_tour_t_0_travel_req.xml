@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0d2663345bf74ab594ceb73ef541a7fa" label="Travel Request" name="x_1564603_tour_t_0_travel_req" type="collection">
+        <element label="Approver" name="approver" reference="sys_user" type="reference"/>
+        <element label="Transportation" name="transportation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Flight" sequence="1" value="flight"/>
+                <element inactive_on_update="false" label="Personal Vehicle" sequence="3" value="personal_vehicle"/>
+                <element inactive_on_update="false" label="Car Rental" sequence="2" value="car_rental"/>
+            </choice>
+        </element>
+        <element label="International Trip" name="international_trip" type="boolean"/>
+        <element label="Business Justification" mandatory="true" max_length="4000" name="business_justification" type="multi_two_lines"/>
+        <element label="Purpose" name="purpose" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Promo Appearance" sequence="3" value="promo_appearance"/>
+                <element inactive_on_update="false" label="Tour Leg" sequence="1" value="tour_leg"/>
+                <element inactive_on_update="false" label="Other" sequence="5" value="other"/>
+                <element inactive_on_update="false" label="Recording Session" sequence="4" value="recording_session"/>
+                <element inactive_on_update="false" label="Festival" sequence="2" value="festival"/>
+            </choice>
+        </element>
+        <element label="Flight Class" name="flight_class" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Economy" sequence="1" value="economy"/>
+                <element inactive_on_update="false" label="Premium Economy" sequence="2" value="premium_economy"/>
+                <element inactive_on_update="false" label="Business" sequence="3" value="business"/>
+            </choice>
+        </element>
+        <element label="Passport Expiration Date" name="passport_expiration_date" type="glide_date"/>
+        <element label="Rental Car Size" name="rental_car_size" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Compact" sequence="1" value="compact"/>
+                <element inactive_on_update="false" label="SUV" sequence="4" value="suv"/>
+                <element inactive_on_update="false" label="Full-size" sequence="3" value="fullsize"/>
+                <element inactive_on_update="false" label="Mid-size" sequence="2" value="midsize"/>
+            </choice>
+        </element>
+        <element display="true" label="Title" mandatory="true" max_length="200" name="title" type="string"/>
+        <element label="Departure Date" mandatory="true" name="departure_date" type="glide_date"/>
+        <element label="Mileage Estimate" name="mileage_estimate" type="integer"/>
+        <element label="Visa Required" name="visa_required" type="boolean"/>
+        <element label="Estimated Total Cost" name="estimated_total_cost" type="decimal"/>
+        <element label="Return Date" mandatory="true" name="return_date" type="glide_date"/>
+        <element label="Destination City" max_length="200" name="destination_city" type="string"/>
+        <index name="index">
+            <element name="approver"/>
+        </index>
+    </element>
+</database>

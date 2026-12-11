@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Trip Basics" section_id="48c9ef620e674b54877f5c92604609dc" sys_domain="global" table="x_1564603_tour_t_0_travel_req" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>8e77f2fd6b8c4e0ba4a899f82ac70156</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>title</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>0cc59efd1b4b4a8baef34e6acd970ef3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>destination_city</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>f2a26059da1e4331bb34754d9763810b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>return_date</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>8016c83c12cc41fbad77adfee7942246</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>bd64b3f890e44d219e561aa9cd8612d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>purpose</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>1145f07a953e4f5d83a95cc9f9aac3d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>departure_date</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>8d034c3d74314466a344b6f6f4dbec4a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:45</sys_created_on>
+            <sys_id>a05fdfceabf54f8fb7768ecb6e26fa25</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:45</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Trip Basics</caption>
+            <header>false</header>
+            <name>x_1564603_tour_t_0_travel_req</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-12 21:46:11</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>48c9ef620e674b54877f5c92604609dc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1564603_tour_t_0_travel_req</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Tour Travel Request" source="x_1564603_tour_t_0">6011ea0d47e01310c50b1a2f316d43e8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Tour Travel Request">6011ea0d47e01310c50b1a2f316d43e8</sys_scope>
+            <sys_update_name>sys_ui_section_48c9ef620e674b54877f5c92604609dc</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-12 21:46:11</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

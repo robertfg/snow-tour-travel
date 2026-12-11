@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="2931b822164f43ca9cd924a14e899394" sys_domain="global" table="x_1564603_tour_t_0_travel_req" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b036d350ccc3496e9f1fb904490c3ce9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1564603_tour_t_0_travel_req" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">2931b822164f43ca9cd924a14e899394</sys_ui_form>
+            <sys_ui_section caption="Trip Basics" display_value="Trip Basics" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">48c9ef620e674b54877f5c92604609dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>195c29734c6045fd92d029a699e373bd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1564603_tour_t_0_travel_req" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">2931b822164f43ca9cd924a14e899394</sys_ui_form>
+            <sys_ui_section caption="Travel Details" display_value="Travel Details" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">4de157efd4484135b712909ea4850465</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8c0d47af2c984a178070ecc4b1f24651</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1564603_tour_t_0_travel_req" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">2931b822164f43ca9cd924a14e899394</sys_ui_form>
+            <sys_ui_section caption="International Travel" display_value="International Travel" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">1c9ed48357264a71bfc896c8191762f5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 21:49:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ddf863329ce940d19deb994112210b52</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1564603_tour_t_0_travel_req" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">2931b822164f43ca9cd924a14e899394</sys_ui_form>
+            <sys_ui_section caption="Justification" display_value="Justification" name="x_1564603_tour_t_0_travel_req" sys_domain="global" view="Default view">b6917f02fbf84e6980bbe46bbc4d5e72</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 21:49:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1564603_tour_t_0_travel_req</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-12 21:46:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2931b822164f43ca9cd924a14e899394</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1564603_tour_t_0_travel_req</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Tour Travel Request" source="x_1564603_tour_t_0">6011ea0d47e01310c50b1a2f316d43e8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Tour Travel Request">6011ea0d47e01310c50b1a2f316d43e8</sys_scope>
+            <sys_update_name>sys_ui_form_sections_2931b822164f43ca9cd924a14e899394</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-12 21:46:10</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bab01568128d471898f32dd1fa0f28e6" label="Expense Report" name="x_1564603_tour_t_0_expense_report" type="collection">
+        <element label="Amount" mandatory="true" name="amount" type="decimal"/>
+        <element label="Travel Request" mandatory="true" name="travel_request" reference="x_1564603_tour_t_0_travel_req" type="reference"/>
+        <element label="Expense Date" mandatory="true" name="expense_date" type="glide_date"/>
+        <element display="true" label="Description" mandatory="true" max_length="200" name="description" type="string"/>
+        <element label="Vendor" max_length="200" name="vendor" type="string"/>
+        <element default="true" label="Reimbursable" name="reimbursable" type="boolean"/>
+        <element label="Payment Method" name="payment_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Invoice" sequence="4" value="invoice"/>
+                <element inactive_on_update="false" label="Corporate Card" sequence="1" value="corporate_card"/>
+                <element inactive_on_update="false" label="Personal Card" sequence="2" value="personal_card"/>
+                <element inactive_on_update="false" label="Cash" sequence="3" value="cash"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
+        <element label="Category" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Airfare" sequence="1" value="airfare"/>
+                <element inactive_on_update="false" label="Per Diem" sequence="6" value="per_diem"/>
+                <element inactive_on_update="false" label="Other" sequence="7" value="other"/>
+                <element inactive_on_update="false" label="Ground Transport" sequence="3" value="ground_transport"/>
+                <element inactive_on_update="false" label="Lodging" sequence="2" value="lodging"/>
+                <element inactive_on_update="false" label="Meals" sequence="4" value="meals"/>
+                <element inactive_on_update="false" label="Equipment Transport" sequence="5" value="equipment_transport"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="travel_request"/>
+        </index>
+    </element>
+</database>
