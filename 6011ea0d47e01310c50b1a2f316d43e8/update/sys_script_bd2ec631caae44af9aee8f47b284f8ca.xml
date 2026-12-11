@@ -31,9 +31,7 @@
         if (current.travel_request.nil()) {
             gs.addErrorMessage('A travel request is required.');
             current.setAbortAction(true);
-            return;
-        }
-        if (current.travel_request.sys_created_by != gs.getUserName()) {
+        } else if (current.travel_request.sys_created_by != gs.getUserName()) {
             gs.addErrorMessage('You can only add expenses to your own travel requests.');
             current.setAbortAction(true);
         }
